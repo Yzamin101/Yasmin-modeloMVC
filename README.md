@@ -1,0 +1,2 @@
+# Yasmin-modeloMVC
+modelo corrigido
